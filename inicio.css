@@ -1,0 +1,134 @@
+body{
+    background-color: #d0ff00;
+}
+
+.navbar{
+    width: 99%;
+    height: 60px;
+    background-color: #b400b4;
+    color: #ffffff;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 10px;
+}
+
+.logo{
+    color: #ffffff;
+    text-shadow: #00c3ff 0px 0px 2px;
+}
+
+.logo span{
+    color: #006eff;
+    text-shadow: #ffffff 0px 0px 2px;
+}
+
+.menu{
+    display: flex;
+    width: 30%;
+    justify-content: center;
+    list-style: none;
+    align-items: center;
+}
+
+.menu a{
+    border-radius: 10px;
+    color : #ffffff;
+    text-decoration: none;
+    padding: 10px 20px;
+}
+
+.menu a:hover{
+    border-radius: 10px;
+    color: #64004f;
+    background-color: #97006a;
+    transition: ease-in-out 0.6s;
+}
+
+.formulario{
+    margin-top: 20px;
+    margin-left: 5px;
+    width: 99.5%;
+    height: 600px;
+    color : #ffffff;
+    background-color: rgb(39, 83, 4);
+    border-radius: 10px;
+}
+
+.formulario h1{
+    flex: 1;
+    color: #d819bc;
+    padding-top: 60px;
+    padding-left: 80px;
+    text-decoration: underline #99aa00;
+}
+
+.formulario h3{    
+    flex: 1;
+    padding-left: 80px;
+    padding-top: 10x;
+    color: #c61313;
+    width: 350px;
+    white-space: pre-wrap;
+}
+
+.formulario img.perfil {
+    position: absolute;
+    width: 300px;
+    right: 400px;
+    top: 150px;
+    border-radius: 50%;
+}
+
+.redes {
+    display: flex;
+    list-style: none;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 20px;
+    padding-right: 80px;
+    align-items: flex-end;
+    list-style: none;
+}
+
+.redestitulo h1 {
+    position: absolute;
+    top: 170px;
+    right: 80px;
+    color: #b91da1;
+    text-decoration: underline #819704;
+    margin: 0;
+    padding: 0;
+    text-align: right;
+}
+
+.redes button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+    width: 100px;
+    right: 10px;
+    padding: 0 20px;
+    border-color: rgb(0, 255, 200);
+    background-color: #00423d;
+    color: #ffffff;
+    cursor: pointer;
+    border-radius: 10%;
+}
+
+.redes button:hover {
+    color: #0c0042;
+    background-color: #0a0097;
+    transition: ease-in-out 0.6s;
+    border-radius: 10%;
+}
+
+.redes button img {
+    width: 20px;
+    height: 20px;
+}
+
+.redes button h3 {
+    color: #000000;
+}
